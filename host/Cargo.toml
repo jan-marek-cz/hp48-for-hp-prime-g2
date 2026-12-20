@@ -1,0 +1,13 @@
+[package]
+name = "hp48-host"
+version = "0.1.0"
+description = "Tools and tests for the HP 48G+ emulator on the computer, with Emu48's C code as the reference"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+hp48-core = { path = "../core", features = ["state"] }
+
+[build-dependencies]
+cc = "1"

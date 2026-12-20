@@ -1,0 +1,13 @@
+[package]
+name = "hp48-core"
+version = "0.1.0"
+description = "An HP 48G+ emulator core: a port of Emu48's 48GX emulation to Rust, without std"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+
+[features]
+# The whole state as a plain struct, for the comparison with Emu48 (host).
+state = []

@@ -1,0 +1,5 @@
+/target/
+/prime/target/
+# The ROM is HP's: each user brings their own (see README.md).
+/rom/*
+!/rom/README.md
